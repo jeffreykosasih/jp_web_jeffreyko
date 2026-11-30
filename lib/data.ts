@@ -138,7 +138,7 @@ export const PROJECTS: ProjectData[] = [
       'A Three.js island where every project is labelled in the scene — visitors know what they are looking at without opening a menu.',
     outcome: '4 labelled landmarks. One look, no extra click.',
     externalUrl: 'https://portjeffrey.vercel.app/',
-    workImage: '/pj_03/pj_03_island.jpg',
+    workImage: '/pj_03/pj_03_island_2611.jpg',
     stages: {
       Problem: {
         content: `Recruiters decide in seconds. A grid of student projects gets scanned and skipped.`,
