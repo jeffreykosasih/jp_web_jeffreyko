@@ -42,9 +42,9 @@ export const About = () => {
           </p>
           <div className='reveal-focus space-y-4' style={joinsAt(440)}>
             <p>
-              I don’t have work experience yet, but I’ve built projects left
-              and right and earned UX design certificates from Google and
-              Microsoft. I hope what I’ve built leads me somewhere.
+              Since then I’ve kept building: nine portfolio projects, from app
+              redesigns to new product concepts, and UX design certificates
+              from Google and Microsoft.
             </p>
             <ul aria-label='Certificates' className='flex flex-wrap gap-3'>
               {CERTIFICATES.map(({ label, name, href, Icon, brand }) => (

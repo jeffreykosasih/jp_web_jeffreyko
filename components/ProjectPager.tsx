@@ -97,8 +97,14 @@ export const ProjectPager = ({ activeSlug }: { activeSlug: string }) => {
             key='project-list'
             initial={{ opacity: 0, y: rise, clipPath: reduced ? 'inset(0 0 0 0)' : 'inset(0 0 100% 0)' }}
             animate={{ opacity: 1, y: 0, clipPath: 'inset(0 0 0 0)' }}
-            exit={{ opacity: 0, y: rise, clipPath: reduced ? 'inset(0 0 0 0)' : 'inset(0 0 100% 0)' }}
-            transition={{ duration: reduced ? 0.12 : 0.32, ease: [0.22, 1, 0.36, 1] }}
+            exit={{
+              opacity: 0,
+              y: rise,
+              clipPath: reduced ? 'inset(0 0 0 0)' : 'inset(0 0 100% 0)',
+              transition: { duration: reduced ? 0.12 : 0.35, ease: [0.4, 0, 0.2, 1] },
+            }}
+            // Unhurried on the way in, so the list reads as it unrolls
+            transition={{ duration: reduced ? 0.12 : 0.6, ease: [0.22, 1, 0.36, 1] }}
             className='absolute left-0 top-full mt-2 w-[min(22rem,calc(100vw-2rem))] rounded-control bg-primary/95 p-2 shadow-2xl backdrop-blur-xl'
           >
             <ol className='flex flex-col'>
@@ -108,9 +114,9 @@ export const ProjectPager = ({ activeSlug }: { activeSlug: string }) => {
                   <motion.li
                     key={project.slug}
                     data-project={project.slug}
-                    initial={{ opacity: 0, x: reduced ? 0 : -12 }}
+                    initial={{ opacity: 0, x: reduced ? 0 : -16 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: reduced ? 0 : 0.06 + i * 0.03, duration: 0.24, ease: 'easeOut' }}
+                    transition={{ delay: reduced ? 0 : 0.18 + i * 0.065, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <Link
                       href={`/pj/${project.slug}`}
